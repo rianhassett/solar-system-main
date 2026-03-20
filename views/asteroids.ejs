@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Solar System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <header class="hero-section text-white text-center d-flex align-items-center justify-content-center">
+        <div class="overlay"></div>
+        <div class="hero-content container">
+            <h1 class="display-3 fw-bold">Explore the Solar System</h1>
+            <p class="lead mt-3">
+                Discover planets, comets, asteroids, and NASA's picture of the day.
+            </p>
+            <a href="#content" class="btn btn-lg btn-glow mt-3">Start Exploring</a>
+        </div>
+    </header>
+
+    <%- include('partials/navbar.ejs') %>
+
+    <main id="content" class="container py-5">
+        <div class="row g-4 align-items-center">
+
+            <div class="col-lg-6">
+                <div class="info-card p-4">
+                    <h2 class="section-title mb-3">Today's Space View</h2>
+                    <p class="section-text">
+                        Dive into a beautiful view of the universe and learn more about the wonders
+                        beyond our planet.
+                    </p>
+                    <p class="section-text">
+                        Asteroids are very cool, keep an eye out for them!
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="image-card">
+                    <img src="<%= image %>" alt="Solar System" class="img-fluid featured-image">
+                </div>
+            </div>
+
+        </div>
+
+        <section class="mt-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-box h-100 text-center p-4">
+                        <h3>Planets</h3>
+                        <p>Learn facts and details about each planet in our solar system.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box h-100 text-center p-4">
+                        <h3>Asteroids</h3>
+                        <p>Explore rocky objects orbiting the Sun and their unique properties.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box h-100 text-center p-4">
+                        <h3>Comets</h3>
+                        <p>See icy visitors with glowing tails traveling across deep space.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
